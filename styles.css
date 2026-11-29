@@ -114,3 +114,8 @@ dialog::backdrop { background: #151514bf; }
 .archive-controls select { width: 150px; }
 .archive-more { text-align: center; margin: 24px 0 36px; }
 .archive-more button[hidden] { display: none; }
+
+.video-route[hidden] { display: none; }
+.video-route { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: .85rem; }
+.video-route select { padding: 5px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); font: inherit; }
+.watch-top .video-route { margin-left: auto; }

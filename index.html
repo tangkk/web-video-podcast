@@ -7,8 +7,8 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Web Video Podcasts</title>
   <link rel="icon" href="./favicon.svg?v=6" type="image/svg+xml">
-  <link rel="stylesheet" href="./styles.css?v=8">
-  <script src="./app.js?v=7" type="module"></script>
+  <link rel="stylesheet" href="./styles.css?v=9">
+  <script src="./app.js?v=8" type="module"></script>
 </head>
 <body>
   <main class="page">
@@ -23,6 +23,9 @@
         <span class="sr-only">搜尋節目、單集或主題</span>
         <input id="search" type="search" placeholder="搜尋節目、單集或主題" autocomplete="off">
         <kbd aria-hidden="true">/</kbd>
+      </label>
+      <label class="video-route" hidden>播放通道
+        <select data-video-route><option value="v1">V1 通道</option><option value="direct">直連</option></select>
       </label>
       <div class="filter-group"><span>語言</span><div id="languages" class="chips" role="group" aria-label="語言"></div></div>
       <div class="filter-group"><span>主題</span><div id="topics" class="chips" role="group" aria-label="主題"></div></div>
@@ -49,6 +52,9 @@
   <dialog id="watch" aria-labelledby="watch-title">
     <div class="watch-top">
       <span class="watch-show" id="watch-show"></span>
+      <label class="video-route" hidden><span class="sr-only">播放器通道</span>
+        <select data-video-route><option value="v1">V1 通道</option><option value="direct">直連</option></select>
+      </label>
       <button id="close-watch" class="icon" type="button" aria-label="關閉播放器" autofocus>×</button>
     </div>
     <div id="screen" class="screen"></div>

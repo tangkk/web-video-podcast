@@ -1,6 +1,6 @@
 import { setupSync } from './sync.js';
 
-const viaV1 = location.origin === 'https://media.tangkk-x2o.com' && location.pathname.startsWith('/web-video-podcast/');
+const onV1 = location.origin === 'https://media.tangkk-x2o.com' && location.pathname.startsWith('/web-video-podcast/');
 const $ = selector => document.querySelector(selector);
 const elements = {
   search: $('#search'), languages: $('#languages'), topics: $('#topics'),
@@ -30,6 +30,25 @@ function writeLocal(key, value) {
   } catch {
     // The catalog also works when browser storage is unavailable.
   }
+}
+
+let videoRoute = onV1 && readLocal('playback-route', 'v1') !== 'direct' ? 'v1' : 'direct';
+const routeSelectors = [...document.querySelectorAll('[data-video-route]')];
+for (const selector of routeSelectors) {
+  selector.parentElement.hidden = !onV1;
+  selector.value = videoRoute;
+  selector.addEventListener('change', () => {
+    videoRoute = selector.value;
+    writeLocal('playback-route', videoRoute);
+    for (const peer of routeSelectors) peer.value = videoRoute;
+    if (!current || !elements.watch.open) return;
+    const {episode, player, initialPosition, autoplay, ready} = current;
+    const position = ready ? player?.getCurrentTime?.() : initialPosition;
+    const playing = ready
+      ? (player.isPlaying ? player.isPlaying() : [1, 3].includes(player.getPlayerState?.()))
+      : autoplay;
+    void startPlayback(episode, Number.isFinite(position) ? position : initialPosition, playing);
+  });
 }
 
 const favorites = new Set();
@@ -97,7 +116,7 @@ function episodeCard(episode) {
   const show = shows.get(episode.showId);
   const title = escape(episode.title);
   const reference = episode.youtube
-    ? `<img src="${viaV1 ? `/video-podcast-api/thumbnail/${episode.youtube}` : `https://i.ytimg.com/vi/${episode.youtube}/mqdefault.jpg`}" alt="" loading="lazy"><span class="play-mark" aria-hidden="true">▶</span>`
+    ? `<img src="${onV1 ? `/video-podcast-api/thumbnail/${episode.youtube}` : `https://i.ytimg.com/vi/${episode.youtube}/mqdefault.jpg`}" alt="" loading="lazy"><span class="play-mark" aria-hidden="true">▶</span>`
     : '<span class="play-mark source-mark" aria-hidden="true">▶</span>';
   const cover = episode.youtube
     ? `<button class="cover" type="button" data-watch="${episode.id}" aria-label="播放 ${title}">${reference}</button>`
@@ -268,7 +287,7 @@ function renderChapters(session) {
   elements.chapters.hidden = !elements.chapters.children.length;
 }
 
-function playOnV1(session, resume) {
+function playOnV1(session, resume, autoplay) {
   const video = document.createElement('video');
   video.controls = true;
   video.playsInline = true;
@@ -279,14 +298,16 @@ function playOnV1(session, resume) {
   session.player = {
     getCurrentTime: () => video.currentTime,
     getDuration: () => video.duration,
+    isPlaying: () => !video.paused && !video.ended,
     seekTo: seconds => { video.currentTime = seconds; },
     destroy: () => { video.pause(); video.removeAttribute('src'); video.load(); }
   };
   let restore = resume || 0;
-  const load = () => {
+  const load = shouldPlay => {
     elements.retry.hidden = true;
     elements.watchState.textContent = '正在由 V1 載入影片…';
     video.src = source;
+    if (!shouldPlay) { video.load(); return; }
     video.play().catch(error => {
       if (current === session && error.name === 'NotAllowedError') {
         elements.watchState.textContent = '請按播放器中的播放鍵。';
@@ -295,10 +316,11 @@ function playOnV1(session, resume) {
   };
   session.retry = () => {
     if (Number.isFinite(video.currentTime) && video.currentTime > 0) restore = video.currentTime;
-    load();
+    load(true);
   };
   video.addEventListener('loadedmetadata', () => {
     if (current !== session) return;
+    session.ready = true;
     if (restore > 0 && Number.isFinite(video.duration)) video.currentTime = Math.min(restore, Math.max(0, video.duration - 1));
     elements.watchState.textContent = '由 V1 播放';
     renderChapters(session);
@@ -316,33 +338,40 @@ function playOnV1(session, resume) {
   });
   elements.screen.replaceChildren(video);
   session.timer = setInterval(() => saveProgress(session), 5000);
-  load();
+  load(autoplay);
 }
 
-async function openVideo(episode, trigger) {
+function openVideo(episode, trigger) {
   if (!episode?.youtube || elements.watch.open) return;
   focusAfterClose = trigger;
   const show = shows.get(episode.showId);
   const resume = progress.get(episode.id)?.seconds;
-  const session = { episode, player: null, lastSavedPosition: resume ?? 0 };
-  current = session;
   elements.watchTitle.textContent = episode.title;
   elements.watchShow.textContent = show.name;
   elements.watchPublished.textContent = episode.publishedAt ? date(episode.publishedAt) : '發布日期未提供';
   elements.source.href = episodeUrl(episode);
+  elements.watch.showModal();
+
+  void startPlayback(episode, resume ?? 0, true);
+}
+
+async function startPlayback(episode, resume, autoplay) {
+  destroyPlayback();
+  const session = {episode, player:null, lastSavedPosition:Math.floor(resume),
+    initialPosition:resume, autoplay, ready:false};
+  current = session;
   elements.chapters.hidden = true;
   elements.chapters.replaceChildren();
   elements.retry.hidden = true;
-  elements.watch.showModal();
 
-  if (viaV1) {
-    playOnV1(session, resume);
+  if (videoRoute === 'v1') {
+    playOnV1(session, resume, autoplay);
     return;
   }
   const options = new URLSearchParams({
-    autoplay: '1', playsinline: '1', enablejsapi: '1', origin: location.origin
+    autoplay: autoplay ? '1' : '0', playsinline: '1', enablejsapi: '1', origin: location.origin
   });
-  if (resume) options.set('start', resume);
+  if (resume) options.set('start', String(Math.floor(resume)));
   const frame = document.createElement('iframe');
   frame.id = 'episode-player';
   frame.title = episode.title;
@@ -373,6 +402,7 @@ async function openVideo(episode, trigger) {
         clearTimeout(session.readyTimeout);
         elements.watchState.textContent = defaultMessage;
         session.player = event.target;
+        session.ready = true;
         renderChapters(session);
         session.timer = setInterval(() => saveProgress(session), 5000);
       },
@@ -395,16 +425,20 @@ async function openVideo(episode, trigger) {
   });
 }
 
-function closeVideo() {
-  if (current) {
-    saveProgress(current, true);
-    sync.flushSoon();
-    clearInterval(current.timer);
-    clearTimeout(current.readyTimeout);
-    current.player?.destroy?.();
-    current = null;
-  }
+function destroyPlayback() {
+  const session = current;
+  if (!session) return;
+  current = null;
+  saveProgress(session, true);
+  clearInterval(session.timer);
+  clearTimeout(session.readyTimeout);
+  session.player?.destroy?.();
   elements.screen.replaceChildren();
+}
+
+function closeVideo() {
+  destroyPlayback();
+  sync.flushSoon();
   if (elements.detail.hidden) renderRecent();
   if (focusAfterClose?.isConnected) focusAfterClose.focus();
   focusAfterClose = null;
