@@ -1,12 +1,14 @@
 import { setupSync } from './sync.js';
 
+const viaV1 = location.origin === 'https://media.tangkk-x2o.com' && location.pathname.startsWith('/web-video-podcast/');
 const $ = selector => document.querySelector(selector);
 const elements = {
   search: $('#search'), languages: $('#languages'), topics: $('#topics'),
   browse: $('#browse'), directory: $('#directory'), summary: $('#summary'),
   detail: $('#detail'), favorites: $('#favorites'), recent: $('#recent'),
   watch: $('#watch'), screen: $('#screen'), chapters: $('#chapters'),
-  watchTitle: $('#watch-title'), watchShow: $('#watch-show'), watchPublished: $('#watch-published'), watchState: $('#watch-state'), source: $('#source')
+  watchTitle: $('#watch-title'), watchShow: $('#watch-show'), watchPublished: $('#watch-published'), watchState: $('#watch-state'), source: $('#source'),
+  retry: $('#retry-video')
 };
 const languages = { all: '全部', en: '英語', cmn: '國語', yue: '粵語' };
 const topics = {
@@ -95,7 +97,7 @@ function episodeCard(episode) {
   const show = shows.get(episode.showId);
   const title = escape(episode.title);
   const reference = episode.youtube
-    ? `<img src="https://i.ytimg.com/vi/${episode.youtube}/mqdefault.jpg" alt="" loading="lazy"><span class="play-mark" aria-hidden="true">▶</span>`
+    ? `<img src="${viaV1 ? `/video-podcast-api/thumbnail/${episode.youtube}` : `https://i.ytimg.com/vi/${episode.youtube}/mqdefault.jpg`}" alt="" loading="lazy"><span class="play-mark" aria-hidden="true">▶</span>`
     : '<span class="play-mark source-mark" aria-hidden="true">▶</span>';
   const cover = episode.youtube
     ? `<button class="cover" type="button" data-watch="${episode.id}" aria-label="播放 ${title}">${reference}</button>`
@@ -266,11 +268,77 @@ function renderChapters(session) {
   elements.chapters.hidden = !elements.chapters.children.length;
 }
 
+function playOnV1(session, resume) {
+  const video = document.createElement('video');
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = 'metadata';
+  video.setAttribute('aria-label', session.episode.title);
+  video.poster = '/video-podcast-api/thumbnail/' + session.episode.youtube;
+  const source = '/video-podcast-api/video/' + session.episode.youtube;
+  session.player = {
+    getCurrentTime: () => video.currentTime,
+    getDuration: () => video.duration,
+    seekTo: seconds => { video.currentTime = seconds; },
+    destroy: () => { video.pause(); video.removeAttribute('src'); video.load(); }
+  };
+  let restore = resume || 0;
+  const load = () => {
+    elements.retry.hidden = true;
+    elements.watchState.textContent = '正在由 V1 載入影片…';
+    video.src = source;
+    video.play().catch(error => {
+      if (current === session && error.name === 'NotAllowedError') {
+        elements.watchState.textContent = '請按播放器中的播放鍵。';
+      }
+    });
+  };
+  session.retry = () => {
+    if (Number.isFinite(video.currentTime) && video.currentTime > 0) restore = video.currentTime;
+    load();
+  };
+  video.addEventListener('loadedmetadata', () => {
+    if (current !== session) return;
+    if (restore > 0 && Number.isFinite(video.duration)) video.currentTime = Math.min(restore, Math.max(0, video.duration - 1));
+    elements.watchState.textContent = '由 V1 播放';
+    renderChapters(session);
+  });
+  video.addEventListener('playing', () => {
+    if (current === session) elements.watchState.textContent = '由 V1 播放';
+  });
+  for (const event of ['pause', 'ended', 'seeked']) {
+    video.addEventListener(event, () => { if (current === session) saveProgress(session, true); });
+  }
+  video.addEventListener('error', () => {
+    if (current !== session) return;
+    elements.watchState.textContent = 'V1 暫時無法讀取這部影片。';
+    elements.retry.hidden = false;
+  });
+  elements.screen.replaceChildren(video);
+  session.timer = setInterval(() => saveProgress(session), 5000);
+  load();
+}
+
 async function openVideo(episode, trigger) {
   if (!episode?.youtube || elements.watch.open) return;
   focusAfterClose = trigger;
   const show = shows.get(episode.showId);
   const resume = progress.get(episode.id)?.seconds;
+  const session = { episode, player: null, lastSavedPosition: resume ?? 0 };
+  current = session;
+  elements.watchTitle.textContent = episode.title;
+  elements.watchShow.textContent = show.name;
+  elements.watchPublished.textContent = episode.publishedAt ? date(episode.publishedAt) : '發布日期未提供';
+  elements.source.href = episodeUrl(episode);
+  elements.chapters.hidden = true;
+  elements.chapters.replaceChildren();
+  elements.retry.hidden = true;
+  elements.watch.showModal();
+
+  if (viaV1) {
+    playOnV1(session, resume);
+    return;
+  }
   const options = new URLSearchParams({
     autoplay: '1', playsinline: '1', enablejsapi: '1', origin: location.origin
   });
@@ -281,23 +349,14 @@ async function openVideo(episode, trigger) {
   frame.allow = 'autoplay; encrypted-media; picture-in-picture';
   frame.allowFullscreen = true;
   frame.src = `https://www.youtube.com/embed/${episode.youtube}?${options}`;
-  const session = { episode, player: null, lastSavedPosition: resume ?? 0 };
   const defaultMessage = resume ? `從 ${time(resume)} 繼續觀看` : '由 YouTube 播放';
   session.readyTimeout = setTimeout(() => {
     if (current === session) {
       elements.watchState.textContent = '播放器載入時間較長，也可在原平台觀看。';
     }
   }, 12000);
-  current = session;
-  elements.watchTitle.textContent = episode.title;
-  elements.watchShow.textContent = show.name;
-  elements.watchPublished.textContent = episode.publishedAt ? `發布日期：${date(episode.publishedAt)}` : '發布日期未提供';
   elements.watchState.textContent = defaultMessage;
-  elements.source.href = episodeUrl(episode);
-  elements.chapters.hidden = true;
-  elements.chapters.replaceChildren();
   elements.screen.replaceChildren(frame);
-  elements.watch.showModal();
 
   const api = await loadYouTube();
   if (current !== session) return;
@@ -397,6 +456,7 @@ elements.favorites.addEventListener('click', () => {
   if (state.favoritesOnly) state.view = 'shows';
   render();
 });
+elements.retry.addEventListener('click', () => current?.retry?.());
 $('#close-watch').addEventListener('click', () => elements.watch.close());
 elements.watch.addEventListener('close', closeVideo);
 window.addEventListener('hashchange', renderRoute);

@@ -74,7 +74,7 @@ dialog::backdrop { background: #151514bf; }
 .watch-top { position: sticky; top: 0; z-index: 1; background: #fff; display: flex; justify-content: space-between; align-items: center; padding: 5px 12px 5px 16px; gap: 8px; }
 .watch-show { color: var(--accent); font-weight: 750; }
 .screen { position: relative; width: 100%; background: #161616; min-height: 200px; max-height: calc(100dvh - 84px); aspect-ratio: 16 / 9; }
-.screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.screen iframe, .screen video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .watch-info { padding: 14px 16px 18px; }
 .watch-info h2 { margin: 0; line-height: 1.25; font-size: 1.25rem; }
 .watch-info .watch-published { margin: 8px 0 4px; color: var(--muted); font-size: .875rem; }
