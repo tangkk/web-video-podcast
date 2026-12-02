@@ -73,6 +73,114 @@
   },
   "episodes": [
     {
+      "id": "yt--sd5uRJ3Gv4",
+      "showId": "valley101",
+      "title": "E263｜OceanBase融资有望超40亿，与CTO杨传辉聊聊Agent时代的数据库行业",
+      "publishedAt": "2026-12-02",
+      "youtube": "-sd5uRJ3Gv4",
+      "duration": 3339,
+      "automatic": true
+    },
+    {
+      "id": "yt-zZjQaS0lpEI",
+      "showId": "shen-talk",
+      "title": "#沈春華《發生沈麼事》S2EP10 — 全台最會洗澡的那個男人！黎世宏深耕社福30年 ft.天主教中華聖母基金會執行長黎世宏",
+      "publishedAt": "2026-12-02",
+      "youtube": "zZjQaS0lpEI",
+      "duration": 2711,
+      "automatic": true
+    },
+    {
+      "id": "yt-_efYZ0UHDag",
+      "showId": "taiwan-law",
+      "title": "政治歸政治 #234｜洋流賽後分析（上）之我好想拿金牌啊",
+      "publishedAt": "2026-12-01",
+      "youtube": "_efYZ0UHDag",
+      "duration": 5194,
+      "automatic": true
+    },
+    {
+      "id": "yt--aitN2KleeM",
+      "showId": "afei",
+      "title": "洋流是台北市選舉天花板嗎？柯文哲比黃國昌更懂藍白合？ft.周偉航 | 斐姨所思【阿姨想知道】 EP328",
+      "publishedAt": "2026-12-01",
+      "youtube": "-aitN2KleeM",
+      "duration": 4239,
+      "automatic": true
+    },
+    {
+      "id": "yt-2Ww62pvrNIo",
+      "showId": "rest-is-politics",
+      "title": "The Rise of the Spanish Far-Right, Explained.",
+      "publishedAt": "2026-12-01",
+      "youtube": "2Ww62pvrNIo",
+      "duration": 2848,
+      "automatic": true
+    },
+    {
+      "id": "yt-69lmLakvDdE",
+      "showId": "lex-fridman",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "publishedAt": "2026-12-01",
+      "youtube": "69lmLakvDdE",
+      "duration": 13202,
+      "automatic": true
+    },
+    {
+      "id": "yt-6jbwTbE9Dmo",
+      "showId": "broken-record",
+      "title": "Rufus Wainwright and Chris Walden on Kurt Weill and 'I’m a Stranger Here Myself'",
+      "publishedAt": "2026-12-01",
+      "youtube": "6jbwTbE9Dmo",
+      "duration": 2720,
+      "automatic": true
+    },
+    {
+      "id": "yt-E9SJdZ-Ke_M",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2589 - Bobby Lee",
+      "publishedAt": "2026-12-01",
+      "youtube": "E9SJdZ-Ke_M",
+      "duration": 6448,
+      "automatic": true
+    },
+    {
+      "id": "yt-G1ROeJuAEwE",
+      "showId": "vergecast",
+      "title": "Newsletters aren't dead, but email might be | The Vergecast",
+      "publishedAt": "2026-12-01",
+      "youtube": "G1ROeJuAEwE",
+      "duration": 2328,
+      "automatic": true
+    },
+    {
+      "id": "yt-R6q-gNcseAE",
+      "showId": "startalk",
+      "title": "Explaining the 2026 Nobel Prize in Physics with Francis Halzen",
+      "publishedAt": "2026-12-01",
+      "youtube": "R6q-gNcseAE",
+      "duration": 3571,
+      "automatic": true
+    },
+    {
+      "id": "yt-RZRfT7Q5nVE",
+      "showId": "pivot",
+      "title": "Jensen Huang Testifies Before Congress. Here’s What We’d Ask Him",
+      "publishedAt": "2026-12-01",
+      "youtube": "RZRfT7Q5nVE",
+      "duration": 3861,
+      "automatic": true
+    },
+    {
+      "id": "yt-voE0GBb9X_s",
+      "showId": "uson",
+      "title": "與Son對話 | 日本AV導演華東 | 香港人成為日本AV導演經歷 | 日本男優、女優合作體驗 | 日本AV文化迷思  | AV女優是被迫？|  張慧敏 | 職場慧眼 | 中文字幕 (AI自動)",
+      "publishedAt": "2026-12-01",
+      "youtube": "voE0GBb9X_s",
+      "duration": 5386,
+      "automatic": true
+    },
+    {
       "id": "yt-9gLM2AQTws4",
       "showId": "shawn-ryan",
       "title": "Luke Reagan - The Lost Knowledge That Vanished With the Library of Alexandria | SRS #361",
@@ -106,6 +214,15 @@
       "publishedAt": "2026-11-30",
       "youtube": "ht3pzatSBXM",
       "duration": 2332,
+      "automatic": true
+    },
+    {
+      "id": "yt-ISMTaoI6jO8",
+      "showId": "rest-is-politics-us",
+      "title": "Why Trump's Jensen Huang's Rescue Will Backfire",
+      "publishedAt": "2026-11-30",
+      "youtube": "ISMTaoI6jO8",
+      "duration": 2334,
       "automatic": true
     },
     {
@@ -402,7 +519,7 @@
       "title": "The Real RFK Jr: MAHA’s Wake Up Call",
       "publishedAt": "2026-11-26",
       "youtube": "ELFEJvsZ0ss",
-      "duration": 2387,
+      "duration": 2327,
       "automatic": true
     },
     {
@@ -444,7 +561,7 @@
     {
       "id": "yt-o5dxT0FrqcE",
       "showId": "rest-is-politics",
-      "title": "Are World Leaders Choosing to COP-out of Climate? | With Mishal Husain",
+      "title": "Why Are World Leaders Going Quiet On Climate? | With Mishal Hussain",
       "publishedAt": "2026-11-26",
       "youtube": "o5dxT0FrqcE",
       "duration": 3163,
@@ -471,7 +588,7 @@
     {
       "id": "yt-SbZL1SXuVbE",
       "showId": "conan",
-      "title": "Conan and the Quazys (Full Episode) | Conan O'Brien Needs A Friend",
+      "title": "\"Conan & The Quazys\" Respond To Fan Voicemails (Full Episode) | Conan O'Brien Needs A Friend",
       "publishedAt": "2026-11-26",
       "youtube": "SbZL1SXuVbE",
       "duration": 1327,
@@ -790,7 +907,7 @@
     {
       "id": "yt-VRTTdp4Tc-Y",
       "showId": "rich-roll",
-      "title": "THE INSANITY BEHIND THE FASTEST MILE IN HISTORY",
+      "title": "The Mindset & Training Behind The World's FASTEST Mile EVER",
       "publishedAt": "2026-11-23",
       "youtube": "VRTTdp4Tc-Y",
       "duration": 7093,
@@ -1183,7 +1300,7 @@
     {
       "id": "yt-UgUIkb5jqEU",
       "showId": "shen-talk",
-      "title": "#沈春華《發生沈麼事》S2EP9 — 離開人人稱羨的台積電工作，#瓦基 靠閱讀走出人生新方向 Ft.站長瓦基",
+      "title": "#沈春華《發生沈麼事》S2EP9 — 離開人人稱羨的台積電工作，#瓦基 靠閱讀走出人生新方向 ft.站長瓦基",
       "publishedAt": "2026-11-18",
       "youtube": "UgUIkb5jqEU",
       "duration": 2609,
@@ -1533,7 +1650,7 @@
     {
       "id": "yt-XLq6unqSNOw",
       "showId": "hong-kong-bean",
-      "title": "【香港 2026.11.16】宗教悼念受「關心」｜成人展突取消現「羅生門」｜ 限制物業查冊惹爭議｜瑪麗𨋢槽把關缺失｜香港Bean啲事",
+      "title": "【香港 2026.11.15】宗教悼念受「關心」｜成人展突取消現「羅生門」｜ 限制物業查冊惹爭議｜瑪麗𨋢槽把關缺失｜香港Bean啲事",
       "publishedAt": "2026-11-15",
       "youtube": "XLq6unqSNOw",
       "duration": 931
@@ -2131,7 +2248,7 @@
     {
       "id": "yt-VyqLmiZSLG4",
       "showId": "modern-wisdom",
-      "title": "The Life You Want Will Cost You Everything - Bugzy Malone (4K)",
+      "title": "A Man Must Take Responsibility For His Own Life - Bugzy Malone (4K)",
       "publishedAt": "2026-11-09",
       "youtube": "VyqLmiZSLG4",
       "duration": 7624,
@@ -2185,7 +2302,7 @@
     {
       "id": "yt-6SZFTbkoWEo",
       "showId": "hong-kong-bean",
-      "title": "【香港 2026.11.09】港澳國安大案宣判｜黃之鋒判囚10年｜澳門首宗國安案區錦新判囚12年半｜大東山百年石屋38萬出售｜香港Bean啲事",
+      "title": "【香港 2026.11.08】港澳國安大案宣判｜黃之鋒判囚10年｜澳門首宗國安案區錦新判囚12年半｜大東山百年石屋38萬出售｜香港Bean啲事",
       "publishedAt": "2026-11-08",
       "youtube": "6SZFTbkoWEo",
       "duration": 727,
