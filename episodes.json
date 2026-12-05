@@ -73,6 +73,33 @@
   },
   "episodes": [
     {
+      "id": "yt-aBuyeswR8zI",
+      "showId": "decoder",
+      "title": "How to train your robot (w/Odyssey’s Oliver Cameron)",
+      "publishedAt": "2026-12-05",
+      "youtube": "aBuyeswR8zI",
+      "duration": 3261,
+      "automatic": true
+    },
+    {
+      "id": "yt-iT-eok1q8JY",
+      "showId": "randgad",
+      "title": "亂gad 第844集 ~ GPT Work 強制上雲/ Google 亂ban人 / 後量子加密(PQC)危機 / Meta Muse Charm / 太空超算 Kyber Galaxy",
+      "publishedAt": "2026-12-05",
+      "youtube": "iT-eok1q8JY",
+      "duration": 6330,
+      "automatic": true
+    },
+    {
+      "id": "yt-nAYGcwS4qaY",
+      "showId": "modern-wisdom",
+      "title": "Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker",
+      "publishedAt": "2026-12-05",
+      "youtube": "nAYGcwS4qaY",
+      "duration": 6083,
+      "automatic": true
+    },
+    {
       "id": "yt-_cao6V2xcto",
       "showId": "drink-with-mario",
       "title": "S8EP189 你會拖延，是因為你把價值的順序搞錯了｜成大電機教授｜李忠憲",
@@ -91,12 +118,30 @@
       "automatic": true
     },
     {
+      "id": "yt-DvsrZqYxJBM",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2592 - Taylor McMahon",
+      "publishedAt": "2026-12-04",
+      "youtube": "DvsrZqYxJBM",
+      "duration": 10189,
+      "automatic": true
+    },
+    {
       "id": "yt-JXEcAT7R8ok",
       "showId": "uson",
       "title": "與Son對話 | 絵麗奈 Erena 素海霖  | 從香港走到日本AV女優 | 打破世俗眼光的人生選擇 | 自主決定自主人生 | 張慧敏 | 職場慧眼 | 中文字幕",
       "publishedAt": "2026-12-04",
       "youtube": "JXEcAT7R8ok",
       "duration": 4190,
+      "automatic": true
+    },
+    {
+      "id": "yt-oiX8xf1Et3A",
+      "showId": "manki-cantonese-podcast",
+      "title": "#66 How will AI change our education? - Intermediate Cantonese Podcast",
+      "publishedAt": "2026-12-04",
+      "youtube": "oiX8xf1Et3A",
+      "duration": 1197,
       "automatic": true
     },
     {
@@ -111,7 +156,7 @@
     {
       "id": "yt-wT7hXcFK4r4",
       "showId": "hard-fork",
-      "title": "Can A.I. Help You Get a Second Date? | Hard Fork",
+      "title": "The People Letting A.I. Run Their Love Lives | Hard Fork",
       "publishedAt": "2026-12-04",
       "youtube": "wT7hXcFK4r4",
       "duration": 3413,
@@ -363,7 +408,7 @@
     {
       "id": "yt-69lmLakvDdE",
       "showId": "lex-fridman",
-      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
       "publishedAt": "2026-12-01",
       "youtube": "69lmLakvDdE",
       "duration": 13202,
@@ -2491,7 +2536,7 @@
     {
       "id": "yt-VyqLmiZSLG4",
       "showId": "modern-wisdom",
-      "title": "The Life You Want Will Cost You Everything - Bugzy Malone (4K)",
+      "title": "A Man Must Take Responsibility For His Own Life - Bugzy Malone (4K)",
       "publishedAt": "2026-11-09",
       "youtube": "VyqLmiZSLG4",
       "duration": 7624,
