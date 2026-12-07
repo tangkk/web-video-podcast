@@ -73,12 +73,156 @@
   },
   "episodes": [
     {
+      "id": "yt-_EScMqtNE6s",
+      "showId": "boyin",
+      "title": "【#博音】EP254｜我們該怎麼理解14歲少年犯？ ft. 戴伸峰教授、黃瑽寧醫師",
+      "publishedAt": "2026-12-07",
+      "youtube": "_EScMqtNE6s",
+      "duration": 4096,
+      "automatic": true
+    },
+    {
+      "id": "yt-0ah9nj1RX10",
+      "showId": "modern-wisdom",
+      "title": "Red Rising: An Excessive Deep Dive With The Author - Pierce Brown",
+      "publishedAt": "2026-12-07",
+      "youtube": "0ah9nj1RX10",
+      "duration": 11321,
+      "automatic": true
+    },
+    {
+      "id": "yt-2-spTl-zCEs",
+      "showId": "drink-with-mario",
+      "title": "陌生開發讓我好消耗，我真的適合做業務嗎？｜EP146｜管理通靈信箱",
+      "publishedAt": "2026-12-07",
+      "youtube": "2-spTl-zCEs",
+      "duration": 1651,
+      "automatic": true
+    },
+    {
+      "id": "yt-2MVPbYbZ7ao",
+      "showId": "huberman-lab",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "publishedAt": "2026-12-07",
+      "youtube": "2MVPbYbZ7ao",
+      "duration": 8057,
+      "automatic": true
+    },
+    {
+      "id": "yt-9UfsMYCzwuQ",
+      "showId": "diary-of-a-ceo",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
+      "publishedAt": "2026-12-07",
+      "youtube": "9UfsMYCzwuQ",
+      "duration": 6545,
+      "automatic": true
+    },
+    {
+      "id": "yt-B0uqpHvVwjw",
+      "showId": "mel",
+      "title": "How to Manifest More Luck, Joy, and Opportunity in Your Life",
+      "publishedAt": "2026-12-07",
+      "youtube": "B0uqpHvVwjw",
+      "duration": 4143,
+      "automatic": true
+    },
+    {
+      "id": "yt-bgtArBJXPcQ",
+      "showId": "shawn-ryan",
+      "title": "Johnny Chang - They Called Him a \"Child Assassin\" at Age 12 | SRS #363",
+      "publishedAt": "2026-12-07",
+      "youtube": "bgtArBJXPcQ",
+      "duration": 13353,
+      "automatic": true
+    },
+    {
+      "id": "yt-CQ9ta3jmNSM",
+      "showId": "drinking-library",
+      "title": "EP151 ㊙️2027 道家流年心法，這件事要小心｜王信凱",
+      "publishedAt": "2026-12-07",
+      "youtube": "CQ9ta3jmNSM",
+      "duration": 4724,
+      "automatic": true
+    },
+    {
+      "id": "yt-ej9zFG3DxKo",
+      "showId": "rest-is-politics-us",
+      "title": "Netanyahu and Trump’s Legacy: Has Israel Lost America?",
+      "publishedAt": "2026-12-07",
+      "youtube": "ej9zFG3DxKo",
+      "duration": 2141,
+      "automatic": true
+    },
+    {
+      "id": "yt-eTf1XZrT6Vg",
+      "showId": "twit",
+      "title": "The Circus Will Move On - AI Puts Cryptography to the Test & Security Experts on Edge",
+      "publishedAt": "2026-12-07",
+      "youtube": "eTf1XZrT6Vg",
+      "duration": 12071,
+      "automatic": true
+    },
+    {
+      "id": "yt-h3amNfnSC-I",
+      "showId": "conan",
+      "title": "Timothy Olyphant Live From The SiriusXM Garage (Full Episode) | Conan O'Brien Needs A Friend",
+      "publishedAt": "2026-12-07",
+      "youtube": "h3amNfnSC-I",
+      "duration": 3785,
+      "automatic": true
+    },
+    {
+      "id": "yt-j6CZSPP2EJA",
+      "showId": "laichieagle",
+      "title": "心事信箱｜腦中珍貴的童年金色記憶球｜跌入低潮要ride the wave｜EP620｜勵志鷹laichieagle",
+      "publishedAt": "2026-12-07",
+      "youtube": "j6CZSPP2EJA",
+      "duration": 3738,
+      "automatic": true
+    },
+    {
+      "id": "yt-RPXw9dZ8kB0",
+      "showId": "onyourpsy",
+      "title": "剛認識就超有默契！一看就知道他跟我磁場不合？心理學解析人際同步《為什麼我們一拍即合》｜哇賽讀心書",
+      "publishedAt": "2026-12-07",
+      "youtube": "RPXw9dZ8kB0",
+      "duration": 1532,
+      "automatic": true
+    },
+    {
+      "id": "yt-T5aK4ps_Q8s",
+      "showId": "club-random",
+      "title": "Linda Perry | Club Random with Bill Maher",
+      "publishedAt": "2026-12-07",
+      "youtube": "T5aK4ps_Q8s",
+      "duration": 6369,
+      "automatic": true
+    },
+    {
+      "id": "yt-tUD2DaYMyY0",
+      "showId": "rich-roll",
+      "title": "Rewire Your Subconscious To TRANSFORM  Your Life & Behavior",
+      "publishedAt": "2026-12-07",
+      "youtube": "tUD2DaYMyY0",
+      "duration": 6641,
+      "automatic": true
+    },
+    {
       "id": "yt-FdVoOm-kucw",
       "showId": "han-talk",
       "title": "【下班瀚你聊】國民黨連敗!親共路線害慘了?!明居正解析!三張圖看懂台灣統獨變化!2026-12-06 Ep.432@TheStormMedia",
       "publishedAt": "2026-12-06",
       "youtube": "FdVoOm-kucw",
       "duration": 3861,
+      "automatic": true
+    },
+    {
+      "id": "yt-gC9FTicGS3k",
+      "showId": "startalk",
+      "title": "The Dawn of Synthetic Cells, with Kate Adamala",
+      "publishedAt": "2026-12-06",
+      "youtube": "gC9FTicGS3k",
+      "duration": 3565,
       "automatic": true
     },
     {
@@ -102,7 +246,7 @@
     {
       "id": "yt-t3IXh6hwVcs",
       "showId": "rest-is-history",
-      "title": "How Nixon’s Paranoia Paved the Road to Watergate",
+      "title": "Watergate: The Scandal that Rocked Richard Nixon",
       "publishedAt": "2026-12-06",
       "youtube": "t3IXh6hwVcs",
       "duration": 5975,
@@ -120,7 +264,7 @@
     {
       "id": "yt-Xa6rrKzNTIg",
       "showId": "lenny",
-      "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers",
+      "title": "We’re entering the era of generalists | Inside tech’s next wave",
       "publishedAt": "2026-12-06",
       "youtube": "Xa6rrKzNTIg",
       "duration": 5625,
@@ -147,7 +291,7 @@
     {
       "id": "yt-nAYGcwS4qaY",
       "showId": "modern-wisdom",
-      "title": "Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker",
+      "title": "The Deadly Crisis Affecting 75% Of Homes - Ariana Thacker",
       "publishedAt": "2026-12-05",
       "youtube": "nAYGcwS4qaY",
       "duration": 6083,
@@ -300,7 +444,7 @@
     {
       "id": "yt-gXM2AlRmBH4",
       "showId": "decoder",
-      "title": "Why Zocdoc’s CEO opened the door to AI agents",
+      "title": "The head of Zocdoc is preparing for a world without websites",
       "publishedAt": "2026-12-03",
       "youtube": "gXM2AlRmBH4",
       "duration": 3378,
@@ -462,7 +606,7 @@
     {
       "id": "yt-69lmLakvDdE",
       "showId": "lex-fridman",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "publishedAt": "2026-12-01",
       "youtube": "69lmLakvDdE",
       "duration": 13202,
@@ -2590,7 +2734,7 @@
     {
       "id": "yt-VyqLmiZSLG4",
       "showId": "modern-wisdom",
-      "title": "The Life You Want Will Cost You Everything - Bugzy Malone (4K)",
+      "title": "A Man Must Take Responsibility For His Own Life - Bugzy Malone (4K)",
       "publishedAt": "2026-11-09",
       "youtube": "VyqLmiZSLG4",
       "duration": 7624,
