@@ -73,6 +73,78 @@
   },
   "episodes": [
     {
+      "id": "yt-0JDvKMRKRaM",
+      "showId": "valley101",
+      "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+      "publishedAt": "2026-12-08",
+      "youtube": "0JDvKMRKRaM",
+      "duration": 6022,
+      "automatic": true
+    },
+    {
+      "id": "yt-aZXOQ4g-Ygg",
+      "showId": "vergecast",
+      "title": "The first phone’s killer app was talking | The Vergecast",
+      "publishedAt": "2026-12-08",
+      "youtube": "aZXOQ4g-Ygg",
+      "duration": 2654,
+      "automatic": true
+    },
+    {
+      "id": "yt-bS7CtHGEGjc",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2593 - Dave Stewart",
+      "publishedAt": "2026-12-08",
+      "youtube": "bS7CtHGEGjc",
+      "duration": 9982,
+      "automatic": true
+    },
+    {
+      "id": "yt-cPPDc9WeLdc",
+      "showId": "han-talk",
+      "title": "【下班瀚你聊】最怕找不到車位!3萬智慧車格上路!新北交通大升級!停車新制一次看!2026-12-08 Ep.433 @TheStormMedia",
+      "publishedAt": "2026-12-08",
+      "youtube": "cPPDc9WeLdc",
+      "duration": 1844,
+      "automatic": true
+    },
+    {
+      "id": "yt-Ojm3Q_-dtGg",
+      "showId": "afei",
+      "title": "美中AI競爭不只比技術，更要比效能？台灣要擴張AI就得考慮使用核能？ft.加州政府研究首席 廖啟宏 | 斐姨所思【阿姨想知道】 EP329",
+      "publishedAt": "2026-12-08",
+      "youtube": "Ojm3Q_-dtGg",
+      "duration": 2454,
+      "automatic": true
+    },
+    {
+      "id": "yt-u6BxOEk63TA",
+      "showId": "broken-record",
+      "title": "Harry Connick Jr. on Honoring His Mother at Carnegie Hall",
+      "publishedAt": "2026-12-08",
+      "youtube": "u6BxOEk63TA",
+      "duration": 3314,
+      "automatic": true
+    },
+    {
+      "id": "yt-u7UukWM2lNw",
+      "showId": "pivot",
+      "title": "Why Elon’s SpaceX-Tesla Merger Fell Apart",
+      "publishedAt": "2026-12-08",
+      "youtube": "u7UukWM2lNw",
+      "duration": 3530,
+      "automatic": true
+    },
+    {
+      "id": "yt-xrV6V08Vrfs",
+      "showId": "uson",
+      "title": "與Son對話 | 劉語喬｜電影《超風》 | 《超風》不只是一部跨性別電影！劉語喬談演員之路、自我認同與愛 | 張慧敏 | 職場慧眼 | 中文字幕",
+      "publishedAt": "2026-12-08",
+      "youtube": "xrV6V08Vrfs",
+      "duration": 4166,
+      "automatic": true
+    },
+    {
       "id": "yt-_EScMqtNE6s",
       "showId": "boyin",
       "title": "【#博音】EP254｜我們該怎麼理解14歲少年犯？ ft. 戴伸峰教授、黃瑽寧醫師",
@@ -84,7 +156,7 @@
     {
       "id": "yt-0ah9nj1RX10",
       "showId": "modern-wisdom",
-      "title": "Red Rising: An Excessive Deep Dive With The Author - Pierce Brown",
+      "title": "The World Of Red Rising: A Very Deep Dive - Pierce Brown",
       "publishedAt": "2026-12-07",
       "youtube": "0ah9nj1RX10",
       "duration": 11321,
@@ -354,7 +426,7 @@
     {
       "id": "yt-wT7hXcFK4r4",
       "showId": "hard-fork",
-      "title": "The People Letting A.I. Run Their Love Lives | Hard Fork",
+      "title": "Can A.I. Actually Fix Your Love Life ? | Hard Fork",
       "publishedAt": "2026-12-04",
       "youtube": "wT7hXcFK4r4",
       "duration": 3413,
@@ -2734,7 +2806,7 @@
     {
       "id": "yt-VyqLmiZSLG4",
       "showId": "modern-wisdom",
-      "title": "A Man Must Take Responsibility For His Own Life - Bugzy Malone (4K)",
+      "title": "The Life You Want Will Cost You Everything - Bugzy Malone (4K)",
       "publishedAt": "2026-11-09",
       "youtube": "VyqLmiZSLG4",
       "duration": 7624,
