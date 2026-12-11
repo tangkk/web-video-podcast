@@ -73,9 +73,135 @@
   },
   "episodes": [
     {
+      "id": "yt-3SgEFvDzIxs",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
+      "publishedAt": "2026-12-10",
+      "youtube": "3SgEFvDzIxs",
+      "duration": 9032,
+      "automatic": true
+    },
+    {
+      "id": "yt-awBialpvOKk",
+      "showId": "modern-wisdom",
+      "title": "You’re Running Out Of Time To Figure Out Your Life - Dr Meg Jay",
+      "publishedAt": "2026-12-10",
+      "youtube": "awBialpvOKk",
+      "duration": 4840,
+      "automatic": true
+    },
+    {
+      "id": "yt-i5L_-FbDGIc",
+      "showId": "decoder",
+      "title": "Anthropic has a plan to stop itself from destroying the world",
+      "publishedAt": "2026-12-10",
+      "youtube": "i5L_-FbDGIc",
+      "duration": 3709,
+      "automatic": true
+    },
+    {
+      "id": "yt-La8TIIYEjIs",
+      "showId": "rest-is-politics-us",
+      "title": "Why Did Trump Just Lash Out at the Fed?",
+      "publishedAt": "2026-12-10",
+      "youtube": "La8TIIYEjIs",
+      "duration": 2591,
+      "automatic": true
+    },
+    {
+      "id": "yt-LV125bS1Uq0",
+      "showId": "taiwan-law",
+      "title": "政治歸政治 #236｜行政院長不副署違憲嗎？珞亦貴智正面交鋒",
+      "publishedAt": "2026-12-10",
+      "youtube": "LV125bS1Uq0",
+      "duration": 6114,
+      "automatic": true
+    },
+    {
+      "id": "yt-NAKhKQrluOY",
+      "showId": "rest-is-politics",
+      "title": "Should We Abolish Private Schools?",
+      "publishedAt": "2026-12-10",
+      "youtube": "NAKhKQrluOY",
+      "duration": 2598,
+      "automatic": true
+    },
+    {
+      "id": "yt-PZRr_GJebAw",
+      "showId": "vergecast",
+      "title": "What data centers really do to the environment | The Vergecast",
+      "publishedAt": "2026-12-10",
+      "youtube": "PZRr_GJebAw",
+      "duration": 2218,
+      "automatic": true
+    },
+    {
+      "id": "yt-qyA5_uVIEy0",
+      "showId": "mel",
+      "title": "#1 Brain Scientist: How to Activate 100% of Your Brain and Change Your Experience of Life",
+      "publishedAt": "2026-12-10",
+      "youtube": "qyA5_uVIEy0",
+      "duration": 4166,
+      "automatic": true
+    },
+    {
+      "id": "yt-RSMnvjTbp6o",
+      "showId": "shawn-ryan",
+      "title": "Alex White - The Case of Edward Snowden | SRS #364",
+      "publishedAt": "2026-12-10",
+      "youtube": "RSMnvjTbp6o",
+      "duration": 13028,
+      "automatic": true
+    },
+    {
+      "id": "yt-SczvNPizFXE",
+      "showId": "npr-newsmakers",
+      "title": "Stephen A. Smith is talking about politics to keep sports from getting boring | Newsmakers",
+      "publishedAt": "2026-12-10",
+      "youtube": "SczvNPizFXE",
+      "duration": 3214,
+      "automatic": true
+    },
+    {
+      "id": "yt-V8AEJS4zZrw",
+      "showId": "rest-is-history",
+      "title": "How the Watergate Break-in Became an Utter Waste of Time",
+      "publishedAt": "2026-12-10",
+      "youtube": "V8AEJS4zZrw",
+      "duration": 4372,
+      "automatic": true
+    },
+    {
+      "id": "yt-XBfORujvX_E",
+      "showId": "rich-roll",
+      "title": "What Alcohol Takes From You & What Quitting Gives You Back",
+      "publishedAt": "2026-12-10",
+      "youtube": "XBfORujvX_E",
+      "duration": 5538,
+      "automatic": true
+    },
+    {
+      "id": "yt-XViYVrtQgYo",
+      "showId": "huberman-lab",
+      "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
+      "publishedAt": "2026-12-10",
+      "youtube": "XViYVrtQgYo",
+      "duration": 2118,
+      "automatic": true
+    },
+    {
+      "id": "yt-YjNT3Dyhnps",
+      "showId": "taiwan-law",
+      "title": "卓榮泰再次「不副署」，國民黨該聲請釋憲破解嗎？副署到底是政治考量還是法律考量？｜法客電台 Video Podcast EP119",
+      "publishedAt": "2026-12-10",
+      "youtube": "YjNT3Dyhnps",
+      "duration": 1822,
+      "automatic": true
+    },
+    {
       "id": "yt-1CWi5ZNHbG0",
       "showId": "rest-is-history",
-      "title": "Vietnam: How Nixon’s Dirty Tricks Sabotaged Peace in 1968",
+      "title": "America Knew It Couldn't Win In Vietnam... Why Did It Go In Anyway?",
       "publishedAt": "2026-12-09",
       "youtube": "1CWi5ZNHbG0",
       "duration": 3280,
@@ -219,7 +345,7 @@
     {
       "id": "yt-ejuC3R4LAsE",
       "showId": "startalk",
-      "title": "America Is Already Metric (You Just Didn’t Notice)",
+      "title": "The Metric System Won, America Just Hasn’t Admitted It",
       "publishedAt": "2026-12-08",
       "youtube": "ejuC3R4LAsE",
       "duration": 1732,
