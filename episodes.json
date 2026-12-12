@@ -73,6 +73,96 @@
   },
   "episodes": [
     {
+      "id": "yt-2JLUd6GUXyc",
+      "showId": "pivot",
+      "title": "Mayor Mamdani Calls Out Elon Musk and Jeff Bezos in His Plan to Tax the Rich",
+      "publishedAt": "2026-12-11",
+      "youtube": "2JLUd6GUXyc",
+      "duration": 3956,
+      "automatic": true
+    },
+    {
+      "id": "yt-2pBmLSEHBlw",
+      "showId": "h3-podcast",
+      "title": "I'm back",
+      "publishedAt": "2026-12-11",
+      "youtube": "2pBmLSEHBlw",
+      "duration": 4449,
+      "automatic": true
+    },
+    {
+      "id": "yt-5CZPso3cvQw",
+      "showId": "dashu-mandarin",
+      "title": "He Just Wanted to Go Home… | Chinese Podcast #231",
+      "publishedAt": "2026-12-11",
+      "youtube": "5CZPso3cvQw",
+      "duration": 2934,
+      "automatic": true
+    },
+    {
+      "id": "yt-ABqseuYe6o8",
+      "showId": "hard-fork",
+      "title": "Inside the Chips at the Center of the Nvidia Scandal | Hard Fork",
+      "publishedAt": "2026-12-11",
+      "youtube": "ABqseuYe6o8",
+      "duration": 3093,
+      "automatic": true
+    },
+    {
+      "id": "yt-aK2QWXVRG90",
+      "showId": "vergecast",
+      "title": "The Muse Charm is not as silly as it looks | The Vergecast",
+      "publishedAt": "2026-12-11",
+      "youtube": "aK2QWXVRG90",
+      "duration": 5357,
+      "automatic": true
+    },
+    {
+      "id": "yt-D-NaTSeJchQ",
+      "showId": "uson",
+      "title": "與Son對話 | 古淖文 German | 演唱會《PRELÚDIO : FÉ》 | 從星光大道到中年好聲音冠軍，多年浮沉終圓紅館夢 | 張慧敏 | 職場慧眼 | 中文字幕",
+      "publishedAt": "2026-12-11",
+      "youtube": "D-NaTSeJchQ",
+      "duration": 3119,
+      "automatic": true
+    },
+    {
+      "id": "yt-jYA-uPtI9tk",
+      "showId": "drink-with-mario",
+      "title": "S8EP190 追求夢想必須承擔痛苦，這想法有點變態｜喜劇演員｜涵冷娜 aka 許乃涵",
+      "publishedAt": "2026-12-11",
+      "youtube": "jYA-uPtI9tk",
+      "duration": 4423,
+      "automatic": true
+    },
+    {
+      "id": "yt-t_BWRXDrYQs",
+      "showId": "onyourpsy",
+      "title": "覺得自己的用心沒被看見？你需要的不是更努力，而是放過自己《神奇柑仔店》｜哇賽讀心書",
+      "publishedAt": "2026-12-11",
+      "youtube": "t_BWRXDrYQs",
+      "duration": 1391,
+      "automatic": true
+    },
+    {
+      "id": "yt-UPiMuwYbzo0",
+      "showId": "waveform",
+      "title": "Motorola is BACK and Our Brand New Studio!",
+      "publishedAt": "2026-12-11",
+      "youtube": "UPiMuwYbzo0",
+      "duration": 6069,
+      "automatic": true
+    },
+    {
+      "id": "yt-zBhEoGRhM0s",
+      "showId": "joe-rogan",
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "publishedAt": "2026-12-11",
+      "youtube": "zBhEoGRhM0s",
+      "duration": 7804,
+      "automatic": true
+    },
+    {
       "id": "yt-3SgEFvDzIxs",
       "showId": "joe-rogan",
       "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
@@ -619,15 +709,6 @@
       "publishedAt": "2026-12-05",
       "youtube": "nAYGcwS4qaY",
       "duration": 6083,
-      "automatic": true
-    },
-    {
-      "id": "yt-_cao6V2xcto",
-      "showId": "drink-with-mario",
-      "title": "S8EP189 你會拖延，是因為你把價值的順序搞錯了｜成大電機教授｜李忠憲",
-      "publishedAt": "2026-12-04",
-      "youtube": "_cao6V2xcto",
-      "duration": 3872,
       "automatic": true
     },
     {
@@ -2425,7 +2506,7 @@
     {
       "id": "yt-zuWGsfw_P4g",
       "showId": "rich-roll",
-      "title": "Attempting The Impossible: RossEdgley's Harrowing 1,000 Mile Swim",
+      "title": "Attempting The Impossible: Ross Edgley's Harrowing 1,000 Mile Swim",
       "publishedAt": "2026-11-16",
       "youtube": "zuWGsfw_P4g",
       "duration": 6071
@@ -3058,7 +3139,7 @@
     {
       "id": "yt-VyqLmiZSLG4",
       "showId": "modern-wisdom",
-      "title": "The Life You Want Will Cost You Everything - Bugzy Malone (4K)",
+      "title": "The Strongest Man Has Nothing to Prove - Bugzy Malone (4K)",
       "publishedAt": "2026-11-09",
       "youtube": "VyqLmiZSLG4",
       "duration": 7624,
