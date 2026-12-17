@@ -73,6 +73,69 @@
   },
   "episodes": [
     {
+      "id": "yt-9Yf9PYc6fx4",
+      "showId": "vergecast",
+      "title": "The AI industry is having a Muse moment | The Vergecast",
+      "publishedAt": "2026-12-17",
+      "youtube": "9Yf9PYc6fx4",
+      "duration": 2602,
+      "automatic": true
+    },
+    {
+      "id": "yt-ftn-uN3qwKY",
+      "showId": "taiwan-law",
+      "title": "政治歸政治 #237｜沈伯洋收抖內有問題嗎？回不副署抖內留言",
+      "publishedAt": "2026-12-17",
+      "youtube": "ftn-uN3qwKY",
+      "duration": 6580,
+      "automatic": true
+    },
+    {
+      "id": "yt-mdYvVIWqg_8",
+      "showId": "diary-of-a-ceo",
+      "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+      "publishedAt": "2026-12-17",
+      "youtube": "mdYvVIWqg_8",
+      "duration": 7407,
+      "automatic": true
+    },
+    {
+      "id": "yt-U-zfJ6BW_cQ",
+      "showId": "onyourpsy",
+      "title": "講不聽、勸不動、嘴上說好就沒下文。《蒼蠅法則》打造無痕推力，想幫家人建立好習慣｜哇賽讀心書",
+      "publishedAt": "2026-12-17",
+      "youtube": "U-zfJ6BW_cQ",
+      "duration": 1483,
+      "automatic": true
+    },
+    {
+      "id": "yt-U1mH5TvJCYc",
+      "showId": "huberman-lab",
+      "title": "Essentials: How Your Brain’s Reward Circuits Shape Behavior & Addiction | Dr. Robert Malenka",
+      "publishedAt": "2026-12-17",
+      "youtube": "U1mH5TvJCYc",
+      "duration": 2242,
+      "automatic": true
+    },
+    {
+      "id": "yt-YgsgyhA4LpU",
+      "showId": "decoder",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "publishedAt": "2026-12-17",
+      "youtube": "YgsgyhA4LpU",
+      "duration": 3954,
+      "automatic": true
+    },
+    {
+      "id": "yt-yI2ku4V2DVA",
+      "showId": "mel",
+      "title": "How to Figure Out Who You Are & What You Really Want",
+      "publishedAt": "2026-12-17",
+      "youtube": "yI2ku4V2DVA",
+      "duration": 2819,
+      "automatic": true
+    },
+    {
       "id": "yt-_Jhu2gMnd0g",
       "showId": "flagrant",
       "title": "Ethan Klein Has Risen + The Great Nanny Lobster Debate",
@@ -156,7 +219,7 @@
     {
       "id": "yt-fWtz2rP38vs",
       "showId": "lenny",
-      "title": "How on earth does Google keep taking the AI lead?",
+      "title": "How Google overcame innovators dilemma | Inside Google's successful new AI strategy",
       "publishedAt": "2026-12-15",
       "youtube": "fWtz2rP38vs",
       "duration": 4555,
@@ -363,7 +426,7 @@
     {
       "id": "yt-VSaorCn-al0",
       "showId": "onyourpsy",
-      "title": "行事曆塞滿，時間依然不夠用…看懂時間匱乏：你需要的不是善用時間，而是增加一點餘裕，減少負擔｜哇賽心觀點X @haovoice （ft.郝序烈）",
+      "title": "行事曆塞滿，時間依然不夠用…看懂時間匱乏：你需要的不是善用時間，而是增加一點餘裕，減少負擔｜哇賽心觀點X @haovoice （ft.郝旭烈）",
       "publishedAt": "2026-12-14",
       "youtube": "VSaorCn-al0",
       "duration": 2589,
@@ -408,7 +471,7 @@
     {
       "id": "yt-asPA1ke_c8c",
       "showId": "lenny",
-      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "title": "88 minutes on the basics of building anything | A necessary reminder with Jeff Patton",
       "publishedAt": "2026-12-13",
       "youtube": "asPA1ke_c8c",
       "duration": 4648,
@@ -1263,7 +1326,7 @@
     {
       "id": "yt-H09zz0PMOIQ",
       "showId": "diary-of-a-ceo",
-      "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
+      "title": "Are You Ready For The AI Financial Meltdown Coming In 2027?",
       "publishedAt": "2026-12-03",
       "youtube": "H09zz0PMOIQ",
       "duration": 7098,
@@ -3544,7 +3607,7 @@
     {
       "id": "yt-VyqLmiZSLG4",
       "showId": "modern-wisdom",
-      "title": "The Life You Want Will Cost You Everything - Bugzy Malone (4K)",
+      "title": "The Strongest Man Has Nothing to Prove - Bugzy Malone (4K)",
       "publishedAt": "2026-11-09",
       "youtube": "VyqLmiZSLG4",
       "duration": 7624,
