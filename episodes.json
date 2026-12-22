@@ -73,6 +73,51 @@
   },
   "episodes": [
     {
+      "id": "yt-jYb8SDka3aw",
+      "showId": "lenny",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "publishedAt": "2026-12-22",
+      "youtube": "jYb8SDka3aw",
+      "duration": 4363,
+      "automatic": true
+    },
+    {
+      "id": "yt-qcVXPYSZfro",
+      "showId": "uson",
+      "title": "與Son對話 | 志雲大師 | 從食環署爭議看管理制度，為何職場會出現冗員？ | 張慧敏 | 職場慧眼 | 中文字幕",
+      "publishedAt": "2026-12-22",
+      "youtube": "qcVXPYSZfro",
+      "duration": 4020,
+      "automatic": true
+    },
+    {
+      "id": "yt-RW2ExRs1U3o",
+      "showId": "no-priors",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "publishedAt": "2026-12-22",
+      "youtube": "RW2ExRs1U3o",
+      "duration": 2357,
+      "automatic": true
+    },
+    {
+      "id": "yt-ZRZUwVLijII",
+      "showId": "pivot",
+      "title": "Kara Swisher’s Advice for Tech CEOs: “Sit Down and Shut Up”",
+      "publishedAt": "2026-12-22",
+      "youtube": "ZRZUwVLijII",
+      "duration": 2283,
+      "automatic": true
+    },
+    {
+      "id": "yt-Zy3lELgA8RQ",
+      "showId": "afei",
+      "title": "中國攻佔台北三步驟？斷台灣網路反而不利認知作戰？ft. 淡江戰略所 揭仲 | 斐姨所思【阿姨想知道】 EP331",
+      "publishedAt": "2026-12-22",
+      "youtube": "Zy3lELgA8RQ",
+      "duration": 3332,
+      "automatic": true
+    },
+    {
       "id": "yt-_eTXSGZfqyk",
       "showId": "drink-with-mario",
       "title": "管理通靈信箱｜EP148｜總是忘記進度，還拿「年紀大記憶力差」當藉口，我該怎麼應對？",
@@ -115,6 +160,15 @@
       "publishedAt": "2026-12-21",
       "youtube": "FPc1k8Erpxc",
       "duration": 1718,
+      "automatic": true
+    },
+    {
+      "id": "yt-H5vbd-BMEYQ",
+      "showId": "shawn-ryan",
+      "title": "Taylor Sheridan - Yellowstone Director: “I’m Going to Write Us Out of This Problem” | SRS #367",
+      "publishedAt": "2026-12-21",
+      "youtube": "H5vbd-BMEYQ",
+      "duration": 7584,
       "automatic": true
     },
     {
@@ -174,7 +228,7 @@
     {
       "id": "yt-NOIPNsfaRyE",
       "showId": "modern-wisdom",
-      "title": "The Life-Changing Philosophy That History Tried To Bury - Jonny Thomson (4K)",
+      "title": "The Ancient Philosophy That Beats Stoicism - Jonny Thomson (4K)",
       "publishedAt": "2026-12-21",
       "youtube": "NOIPNsfaRyE",
       "duration": 5916,
@@ -226,6 +280,15 @@
       "automatic": true
     },
     {
+      "id": "yt-y5gVdBRedzk",
+      "showId": "rest-is-politics-us",
+      "title": "Mocked By MAGA: Is JD Vance Finished?",
+      "publishedAt": "2026-12-21",
+      "youtube": "y5gVdBRedzk",
+      "duration": 2188,
+      "automatic": true
+    },
+    {
       "id": "yt-zRnhHlPW1dA",
       "showId": "onyourpsy",
       "title": "累到感受不到幸福、努力也跟不上別人…..這一年辛苦了，別把自己一個人丟在雨裡｜哇賽心觀點（ft.許茉莉）",
@@ -255,7 +318,7 @@
     {
       "id": "yt-Ghu6Od2nCuA",
       "showId": "lex-fridman",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Future of AI & Programming with Anthropic Engineering Team | Lex Fridman Podcast #507",
       "publishedAt": "2026-12-20",
       "youtube": "Ghu6Od2nCuA",
       "duration": 9229,
@@ -444,7 +507,7 @@
     {
       "id": "yt-uBNdA_R--KA",
       "showId": "hard-fork",
-      "title": "Lutnick's Defiant Senate Testimony and What’s Next for Nvidia | Hard Fork",
+      "title": "Let’s Talk About the Insane Year We Just Lived Through | Hard Fork",
       "publishedAt": "2026-12-18",
       "youtube": "uBNdA_R--KA",
       "duration": 3795,
@@ -624,7 +687,7 @@
     {
       "id": "yt-ds2Px7WTV6E",
       "showId": "broken-record",
-      "title": "A Very Broken Record Christmas with You'll Hear It",
+      "title": "The Craft of Christmas Songs: A Musical Deep Dive with You'll Hear It",
       "publishedAt": "2026-12-15",
       "youtube": "ds2Px7WTV6E",
       "duration": 2902,
@@ -1353,7 +1416,7 @@
     {
       "id": "yt-u6BxOEk63TA",
       "showId": "broken-record",
-      "title": "Harry Connick Jr. on Honoring His Mother at Carnegie Hall",
+      "title": "Harry Connick Jr. on Music, Memory, and Losing His Mother",
       "publishedAt": "2026-12-08",
       "youtube": "u6BxOEk63TA",
       "duration": 3314,
