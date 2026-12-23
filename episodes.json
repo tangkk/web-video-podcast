@@ -73,12 +73,66 @@
   },
   "episodes": [
     {
+      "id": "yt-AXBtmd7sZic",
+      "showId": "cinespot",
+      "title": "《沙丘瀚戰-第三章》影評：獨裁者變悲劇英雄? 原著《沙丘救世主》與電影版異同大分析！",
+      "publishedAt": "2026-12-23",
+      "youtube": "AXBtmd7sZic",
+      "duration": 1529,
+      "automatic": true
+    },
+    {
+      "id": "yt-PtuWH7e-LHw",
+      "showId": "han-talk",
+      "title": "【下班瀚你聊】40藍委逼宮鄭麗文!只為保住自己席次?!民眾黨討副議長.副總統!國民黨吞苦果?!2028!2026-12-23 Ep.437@TheStormMedia",
+      "publishedAt": "2026-12-23",
+      "youtube": "PtuWH7e-LHw",
+      "duration": 3630,
+      "automatic": true
+    },
+    {
+      "id": "yt-DJsxaeUPXfM",
+      "showId": "startalk",
+      "title": "Jim Al-Khalili On Time",
+      "publishedAt": "2026-12-22",
+      "youtube": "DJsxaeUPXfM",
+      "duration": 3155,
+      "automatic": true
+    },
+    {
       "id": "yt-jYb8SDka3aw",
       "showId": "lenny",
-      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "title": "Why AI is silently making everyone a creator | Inside the next creator economy",
       "publishedAt": "2026-12-22",
       "youtube": "jYb8SDka3aw",
       "duration": 4363,
+      "automatic": true
+    },
+    {
+      "id": "yt-K0B0TWAddTk",
+      "showId": "roadside",
+      "title": "平安夜第一次見面就上房？情慾自主 Macy Chan 大爆聖誕約會潛規則！",
+      "publishedAt": "2026-12-22",
+      "youtube": "K0B0TWAddTk",
+      "duration": 1080,
+      "automatic": true
+    },
+    {
+      "id": "yt-KgsNueA6rEo",
+      "showId": "rest-is-politics",
+      "title": "Rory and Alastair’s Big Political Christmas Quiz",
+      "publishedAt": "2026-12-22",
+      "youtube": "KgsNueA6rEo",
+      "duration": 3476,
+      "automatic": true
+    },
+    {
+      "id": "yt-PRnW9EGr7Rk",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2600 - Matt McCusker",
+      "publishedAt": "2026-12-22",
+      "youtube": "PRnW9EGr7Rk",
+      "duration": 10024,
       "automatic": true
     },
     {
@@ -97,6 +151,15 @@
       "publishedAt": "2026-12-22",
       "youtube": "RW2ExRs1U3o",
       "duration": 2357,
+      "automatic": true
+    },
+    {
+      "id": "yt-ZEheHVY89Iw",
+      "showId": "dwarkesh",
+      "title": "Are the big labs about to eat robotics? – Sergey Levine",
+      "publishedAt": "2026-12-22",
+      "youtube": "ZEheHVY89Iw",
+      "duration": 4246,
       "automatic": true
     },
     {
@@ -318,7 +381,7 @@
     {
       "id": "yt-Ghu6Od2nCuA",
       "showId": "lex-fridman",
-      "title": "Future of AI & Programming with Anthropic Engineering Team | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "publishedAt": "2026-12-20",
       "youtube": "Ghu6Od2nCuA",
       "duration": 9229,
@@ -471,7 +534,7 @@
     {
       "id": "yt-HjQ6NxFfzU0",
       "showId": "h3-podcast",
-      "title": "responding to tamara joseph",
+      "title": "my response to tamara joseph's accusations",
       "publishedAt": "2026-12-18",
       "youtube": "HjQ6NxFfzU0",
       "duration": 4049,
@@ -813,7 +876,7 @@
     {
       "id": "yt-7dlUt-NhYsk",
       "showId": "drinking-library",
-      "title": "EP152 你不是想太多，是想得不夠美｜松柏仁波切",
+      "title": "EP152 這世上沒有圓滿，追求就死路一條｜松柏仁波切",
       "publishedAt": "2026-12-14",
       "youtube": "7dlUt-NhYsk",
       "duration": 5955,
