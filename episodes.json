@@ -73,6 +73,87 @@
   },
   "episodes": [
     {
+      "id": "yt-cZsGxbTu6cg",
+      "showId": "diary-of-a-ceo",
+      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "publishedAt": "2026-12-24",
+      "youtube": "cZsGxbTu6cg",
+      "duration": 7467,
+      "automatic": true
+    },
+    {
+      "id": "yt-fNQBZuH-G6Q",
+      "showId": "h3-podcast",
+      "title": "HUGE ANNOUNCEMENT!",
+      "publishedAt": "2026-12-24",
+      "youtube": "fNQBZuH-G6Q",
+      "duration": 6781,
+      "automatic": true
+    },
+    {
+      "id": "yt-fsIh4FZHVfQ",
+      "showId": "mel",
+      "title": "This One Harvard Study Will Change How You Think About Your Entire Life",
+      "publishedAt": "2026-12-24",
+      "youtube": "fsIh4FZHVfQ",
+      "duration": 4128,
+      "automatic": true
+    },
+    {
+      "id": "yt-MOSVyWCCFnQ",
+      "showId": "huberman-lab",
+      "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+      "publishedAt": "2026-12-24",
+      "youtube": "MOSVyWCCFnQ",
+      "duration": 2204,
+      "automatic": true
+    },
+    {
+      "id": "yt-vwk7QECDQhc",
+      "showId": "rich-roll",
+      "title": "13 Powerful Moments From The Rich Roll Podcast | 2026",
+      "publishedAt": "2026-12-24",
+      "youtube": "vwk7QECDQhc",
+      "duration": 8829,
+      "automatic": true
+    },
+    {
+      "id": "yt-Zs3G4DW9uZ0",
+      "showId": "taiwan-law",
+      "title": "「越想越不對勁」合理嗎？性暴力其實最常發生在清呂關係？feat. 暖暖 Sunshine 協會 湯淨、姿雯｜法客電台 Video Podcast EP121",
+      "publishedAt": "2026-12-24",
+      "youtube": "Zs3G4DW9uZ0",
+      "duration": 1798,
+      "automatic": true
+    },
+    {
+      "id": "yt-1hGT1iyZsR4",
+      "showId": "laichieagle",
+      "title": "心事信箱｜信錯相識多年朋友｜搞手悲歌😭我都想有人俾驚喜我｜EP625｜勵志鷹laichieagle",
+      "publishedAt": "2026-12-23",
+      "youtube": "1hGT1iyZsR4",
+      "duration": 3608,
+      "automatic": true
+    },
+    {
+      "id": "yt-2xc06nU2NH0",
+      "showId": "theo-von",
+      "title": "Cold Cigarette Christmas | This Past Weekend w/ Theo Von #703",
+      "publishedAt": "2026-12-23",
+      "youtube": "2xc06nU2NH0",
+      "duration": 3792,
+      "automatic": true
+    },
+    {
+      "id": "yt-3L9i7vaTkdM",
+      "showId": "joe-rogan",
+      "title": "JRE MMA Show #191 - Protect Ya Neck",
+      "publishedAt": "2026-12-23",
+      "youtube": "3L9i7vaTkdM",
+      "duration": 11359,
+      "automatic": true
+    },
+    {
       "id": "yt-AXBtmd7sZic",
       "showId": "cinespot",
       "title": "《沙丘瀚戰-第三章》影評：獨裁者變悲劇英雄? 原著《沙丘救世主》與電影版異同大分析！",
@@ -3145,7 +3226,7 @@
     {
       "id": "yt-v1X9Fqs5a14",
       "showId": "lex-fridman",
-      "title": "GTA 6, Crime, Jewel Heists, Prison, Corrupt Cops, Mafia, Miami & Money | Lex Fridman Podcast #505",
+      "title": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "publishedAt": "2026-11-19",
       "youtube": "v1X9Fqs5a14",
       "duration": 12074,
