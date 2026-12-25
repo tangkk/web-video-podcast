@@ -73,6 +73,60 @@
   },
   "episodes": [
     {
+      "id": "yt-_c2R1XrnVUA",
+      "showId": "uson",
+      "title": "與Son對話 | 黃博 | 在最沒有自信的時候參賽，從紀錄片編導走到《中年好聲音3》冠軍 | 張慧敏 | 職場慧眼 | 中文字幕",
+      "publishedAt": "2026-12-25",
+      "youtube": "_c2R1XrnVUA",
+      "duration": 3272,
+      "automatic": true
+    },
+    {
+      "id": "yt-9EakDK4TAg4",
+      "showId": "dashu-mandarin",
+      "title": "80 Minutes of CHINESE COVERSATION! Chinese Podcast for Advanced Chinese | Chinese Podcast #233",
+      "publishedAt": "2026-12-25",
+      "youtube": "9EakDK4TAg4",
+      "duration": 4853,
+      "automatic": true
+    },
+    {
+      "id": "yt-AJFQ3GlSNEI",
+      "showId": "shawn-ryan",
+      "title": "Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive | SRS #368",
+      "publishedAt": "2026-12-25",
+      "youtube": "AJFQ3GlSNEI",
+      "duration": 16965,
+      "automatic": true
+    },
+    {
+      "id": "yt-DniFoNBShyM",
+      "showId": "onyourpsy",
+      "title": "有溫度地好好說話。非暴力溝通四步驟，讓語言成為合作的橋樑，看見彼此最友善美好的一面｜哇賽心觀點（ft.賴佩霞）",
+      "publishedAt": "2026-12-25",
+      "youtube": "DniFoNBShyM",
+      "duration": 2038,
+      "automatic": true
+    },
+    {
+      "id": "yt-jleP-6J012c",
+      "showId": "drink-with-mario",
+      "title": "S8EP192 一碗刨冰比正餐還貴？京都人吃的不是配料，是冰和季節｜作家｜曲培棻",
+      "publishedAt": "2026-12-25",
+      "youtube": "jleP-6J012c",
+      "duration": 4541,
+      "automatic": true
+    },
+    {
+      "id": "yt-2WR5m-8Rsis",
+      "showId": "rest-is-history",
+      "title": "A Christmas Carol and the Making of Christmas",
+      "publishedAt": "2026-12-24",
+      "youtube": "2WR5m-8Rsis",
+      "duration": 3927,
+      "automatic": true
+    },
+    {
       "id": "yt-cZsGxbTu6cg",
       "showId": "diary-of-a-ceo",
       "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
@@ -97,6 +151,24 @@
       "publishedAt": "2026-12-24",
       "youtube": "fsIh4FZHVfQ",
       "duration": 4128,
+      "automatic": true
+    },
+    {
+      "id": "yt-gocI1srVc04",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2601 - Brian Redban",
+      "publishedAt": "2026-12-24",
+      "youtube": "gocI1srVc04",
+      "duration": 9434,
+      "automatic": true
+    },
+    {
+      "id": "yt-lgDPFU0q6uc",
+      "showId": "modern-wisdom",
+      "title": "The Best Moments Of Modern Wisdom (2026)",
+      "publishedAt": "2026-12-24",
+      "youtube": "lgDPFU0q6uc",
+      "duration": 11646,
       "automatic": true
     },
     {
@@ -462,7 +534,7 @@
     {
       "id": "yt-Ghu6Od2nCuA",
       "showId": "lex-fridman",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "publishedAt": "2026-12-20",
       "youtube": "Ghu6Od2nCuA",
       "duration": 9229,
