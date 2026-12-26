@@ -73,6 +73,33 @@
   },
   "episodes": [
     {
+      "id": "yt-_kb7Ll0yWSQ",
+      "showId": "green-bean",
+      "title": "EP228｜兩邊走走 2026回顧系列：為何感覺和香港的距離漸遠？｜宏福苑大火一年後，社會為何仍未釋懷？｜特區「主動」服務國家大局，告別發展自主經濟多元｜「由治及興」成果疏離，意見受壓削弱歸屬感",
+      "publishedAt": "2026-12-26",
+      "youtube": "_kb7Ll0yWSQ",
+      "duration": 3721,
+      "automatic": true
+    },
+    {
+      "id": "yt-MLPoY7p-QyI",
+      "showId": "taiwan-law",
+      "title": "政治歸政治 #238｜殺警案改判無期，罵法院就能保護被害人嗎？",
+      "publishedAt": "2026-12-26",
+      "youtube": "MLPoY7p-QyI",
+      "duration": 3412,
+      "automatic": true
+    },
+    {
+      "id": "yt-OB6OiKH8ZsE",
+      "showId": "randgad",
+      "title": "亂gad 第847集 ~ OpenAI 啲 AI 唔做嘢走去結婚 / Claude Opus 5.6 / Starship 兩截首次齊齊降落 / 真人版薩爾達預告",
+      "publishedAt": "2026-12-26",
+      "youtube": "OB6OiKH8ZsE",
+      "duration": 3625,
+      "automatic": true
+    },
+    {
       "id": "yt-_c2R1XrnVUA",
       "showId": "uson",
       "title": "與Son對話 | 黃博 | 在最沒有自信的時候參賽，從紀錄片編導走到《中年好聲音3》冠軍 | 張慧敏 | 職場慧眼 | 中文字幕",
@@ -93,7 +120,7 @@
     {
       "id": "yt-AJFQ3GlSNEI",
       "showId": "shawn-ryan",
-      "title": "Matty Roberts - Navy SEAL Recounts Operation Red Wings & Seeing Marcus Luttrell Alive | SRS #368",
+      "title": "Matty Roberts - Navy SEAL on Operation Red Wings: “They Took My Seat” | SRS #368",
       "publishedAt": "2026-12-25",
       "youtube": "AJFQ3GlSNEI",
       "duration": 16965,
@@ -109,12 +136,30 @@
       "automatic": true
     },
     {
+      "id": "yt-Ib2Dxk8KLi0",
+      "showId": "manki-cantonese-podcast",
+      "title": "#68 Our Useless Skills - Intermediate Cantonese Podcast",
+      "publishedAt": "2026-12-25",
+      "youtube": "Ib2Dxk8KLi0",
+      "duration": 1029,
+      "automatic": true
+    },
+    {
       "id": "yt-jleP-6J012c",
       "showId": "drink-with-mario",
       "title": "S8EP192 一碗刨冰比正餐還貴？京都人吃的不是配料，是冰和季節｜作家｜曲培棻",
       "publishedAt": "2026-12-25",
       "youtube": "jleP-6J012c",
       "duration": 4541,
+      "automatic": true
+    },
+    {
+      "id": "yt-KlfcpZudJC8",
+      "showId": "flagrant",
+      "title": "FLAGRANT BEST OF 2026",
+      "publishedAt": "2026-12-25",
+      "youtube": "KlfcpZudJC8",
+      "duration": 14941,
       "automatic": true
     },
     {
@@ -534,7 +579,7 @@
     {
       "id": "yt-Ghu6Od2nCuA",
       "showId": "lex-fridman",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "publishedAt": "2026-12-20",
       "youtube": "Ghu6Od2nCuA",
       "duration": 9229,
@@ -552,7 +597,7 @@
     {
       "id": "yt-zyJzzvtR-nM",
       "showId": "modern-wisdom",
-      "title": "I used to dream of leaving this place. Now I’m back.",
+      "title": "I used to dream of leaving this place… now I’m back.",
       "publishedAt": "2026-12-20",
       "youtube": "zyJzzvtR-nM",
       "duration": 2280,
@@ -3298,7 +3343,7 @@
     {
       "id": "yt-v1X9Fqs5a14",
       "showId": "lex-fridman",
-      "title": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
+      "title": "GTA 6, Crime, Prison Gangs, Jewel Heists, Miami, Corrupt Cops & Money | Lex Fridman Podcast #505",
       "publishedAt": "2026-11-19",
       "youtube": "v1X9Fqs5a14",
       "duration": 12074,
