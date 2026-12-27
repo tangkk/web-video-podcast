@@ -73,12 +73,48 @@
   },
   "episodes": [
     {
+      "id": "yt--vhHPslEg1Y",
+      "showId": "bailingguo",
+      "title": "百靈果NEWS｜生病不要來上班、北海道到處都是葬儀社、為什麼美國這麼難滲透中國",
+      "publishedAt": "2026-12-27",
+      "youtube": "-vhHPslEg1Y",
+      "duration": 2787,
+      "automatic": true
+    },
+    {
+      "id": "yt-55n5XOckDfc",
+      "showId": "han-talk",
+      "title": "【下班瀚你聊】中國羞辱高市!日本安保三文書力挺台灣?蔣萬安民調領先!藍白合真能扳倒賴清德?2026-12-27 Ep.438@TheStormMedia",
+      "publishedAt": "2026-12-27",
+      "youtube": "55n5XOckDfc",
+      "duration": 3460,
+      "automatic": true
+    },
+    {
+      "id": "yt-obeZ6FacTHM",
+      "showId": "one-night-talk",
+      "title": "《東張西望》到底係時事節目、愛情真人騷，定係《中年好聲音》？🤣今集《三姑亂噏嘢》同大家一齊拆解「鹹濕大番薯」事件！【三姑亂噏嘢】｜  EP 107｜ ONT｜12.25｜主持: Uki + Sunny",
+      "publishedAt": "2026-12-27",
+      "youtube": "obeZ6FacTHM",
+      "duration": 1325,
+      "automatic": true
+    },
+    {
       "id": "yt-_kb7Ll0yWSQ",
       "showId": "green-bean",
       "title": "EP228｜兩邊走走 2026回顧系列：為何感覺和香港的距離漸遠？｜宏福苑大火一年後，社會為何仍未釋懷？｜特區「主動」服務國家大局，告別發展自主經濟多元｜「由治及興」成果疏離，意見受壓削弱歸屬感",
       "publishedAt": "2026-12-26",
       "youtube": "_kb7Ll0yWSQ",
       "duration": 3721,
+      "automatic": true
+    },
+    {
+      "id": "yt-D1spGsH2aXI",
+      "showId": "modern-wisdom",
+      "title": "Why You’re Stuck In A Dopamine Hole (and how to escape) - Newel Of Knowledge (4K)",
+      "publishedAt": "2026-12-26",
+      "youtube": "D1spGsH2aXI",
+      "duration": 6506,
       "automatic": true
     },
     {
@@ -96,7 +132,16 @@
       "title": "亂gad 第847集 ~ OpenAI 啲 AI 唔做嘢走去結婚 / Claude Opus 5.6 / Starship 兩截首次齊齊降落 / 真人版薩爾達預告",
       "publishedAt": "2026-12-26",
       "youtube": "OB6OiKH8ZsE",
-      "duration": 3625,
+      "duration": 3630,
+      "automatic": true
+    },
+    {
+      "id": "yt-RLL_YAf8bLA",
+      "showId": "uson",
+      "title": "與Son對話丨Live丨2026回顧 | 張慧敏 | 職場慧眼",
+      "publishedAt": "2026-12-26",
+      "youtube": "RLL_YAf8bLA",
+      "duration": 2719,
       "automatic": true
     },
     {
@@ -318,7 +363,7 @@
     {
       "id": "yt-KgsNueA6rEo",
       "showId": "rest-is-politics",
-      "title": "Rory and Alastair’s Big Political Christmas Quiz",
+      "title": "Rory and Alastair Go Head-to-Head on 2026’s Biggest Moments",
       "publishedAt": "2026-12-22",
       "youtube": "KgsNueA6rEo",
       "duration": 3476,
@@ -579,7 +624,7 @@
     {
       "id": "yt-Ghu6Od2nCuA",
       "showId": "lex-fridman",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Anthropic & the Future of AI: Claude, Claude Code, Programming & Agents | Lex Fridman Podcast #507",
       "publishedAt": "2026-12-20",
       "youtube": "Ghu6Od2nCuA",
       "duration": 9229,
@@ -735,7 +780,7 @@
       "title": "my response to tamara joseph's accusations",
       "publishedAt": "2026-12-18",
       "youtube": "HjQ6NxFfzU0",
-      "duration": 4049,
+      "duration": 4006,
       "automatic": true
     },
     {
