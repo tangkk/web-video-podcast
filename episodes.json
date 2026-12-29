@@ -73,6 +73,42 @@
   },
   "episodes": [
     {
+      "id": "yt-CzxpiiexYz4",
+      "showId": "h3-podcast",
+      "title": "I'm About to Make (another) Huge Mistake",
+      "publishedAt": "2026-12-29",
+      "youtube": "CzxpiiexYz4",
+      "duration": 5986,
+      "automatic": true
+    },
+    {
+      "id": "yt-MKUHTc9bWTQ",
+      "showId": "pivot",
+      "title": "Kara & Scott's 2027 Predictions: AI, Trump, Markets and… President Scaramucci?",
+      "publishedAt": "2026-12-29",
+      "youtube": "MKUHTc9bWTQ",
+      "duration": 2707,
+      "automatic": true
+    },
+    {
+      "id": "yt-UR3QlgjtITA",
+      "showId": "uson",
+      "title": "與Son對話 | 林雋永 | 成為巴黎歌劇院首位華人舞者，為何選擇在事業巔峰離開？ | 張慧敏 | 職場慧眼 | 中文字幕",
+      "publishedAt": "2026-12-29",
+      "youtube": "UR3QlgjtITA",
+      "duration": 3560,
+      "automatic": true
+    },
+    {
+      "id": "yt-ZVHEzHNew9U",
+      "showId": "afei",
+      "title": "臺灣明明很有錢，市容為什麼那麼醜？太愛CP值是元兇？ft.沒轉外框的學藝股長@artLandon001 | 斐姨所思【阿姨想知道】 EP332",
+      "publishedAt": "2026-12-29",
+      "youtube": "ZVHEzHNew9U",
+      "duration": 2164,
+      "automatic": true
+    },
+    {
       "id": "yt-2LH2X3NxH1g",
       "showId": "drink-with-mario",
       "title": "管理通靈信箱｜EP149｜覺得身心俱疲想請病假，這樣是不負責任嗎？",
@@ -210,7 +246,7 @@
     {
       "id": "yt-YlrV_r2IRkQ",
       "showId": "onyourpsy",
-      "title": "[深度] 越常回憶的往事，越容易失真。記憶操控：解密諾貝爾獎的光遺傳學與人類應用｜哇賽心觀點（ft.謝伯讓教授）",
+      "title": "[深度] 6小時內可以刪掉痛苦的回憶？記憶操控：用光植入假記憶、拆解情緒與事件，談大腦如何改寫過去｜哇賽心觀點（ft.謝伯讓教授）",
       "publishedAt": "2026-12-28",
       "youtube": "YlrV_r2IRkQ",
       "duration": 3393,
@@ -354,7 +390,7 @@
     {
       "id": "yt-cZsGxbTu6cg",
       "showId": "diary-of-a-ceo",
-      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "title": "Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "publishedAt": "2026-12-24",
       "youtube": "cZsGxbTu6cg",
       "duration": 7467,
@@ -651,7 +687,7 @@
     {
       "id": "yt-KmZPTZXQkHc",
       "showId": "boyin",
-      "title": "【#博音】EP256｜最重要的財富，是一輩子過去，我們有哪些體驗 ft. 蘇予昕、Will 黃士豪",
+      "title": "【#博音】EP256 | 金錢與快樂的實際關聯 ft. 蘇予昕、Will 黃士豪",
       "publishedAt": "2026-12-21",
       "youtube": "KmZPTZXQkHc",
       "duration": 4661,
@@ -1236,7 +1272,7 @@
     {
       "id": "yt-4nk4pOmAuAg",
       "showId": "mel",
-      "title": "The 7 Best Pieces of Advice I've Ever Received (That Changed My Life)",
+      "title": "The 7 Best Pieces of Advice I've Ever Received (Use These in 2027)",
       "publishedAt": "2026-12-14",
       "youtube": "4nk4pOmAuAg",
       "duration": 3499,
