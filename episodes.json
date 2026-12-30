@@ -73,12 +73,75 @@
   },
   "episodes": [
     {
+      "id": "yt-pnCveK3l-Kc",
+      "showId": "han-talk",
+      "title": "【下班瀚你聊】劉方慈王義川參戰!中彰嘉補選變數大?!藍白2028怎麼打?侯友宜成最強副手?!2026-12-30 Ep.439@TheStormMedia",
+      "publishedAt": "2026-12-30",
+      "youtube": "pnCveK3l-Kc",
+      "duration": 3255,
+      "automatic": true
+    },
+    {
+      "id": "yt-Q1wc8i_TU2E",
+      "showId": "laichieagle",
+      "title": "泰式按摩dokidoki🥵同好朋友玉帛相見｜正常係咪除晒衫㗎？ft. 505@識你佳｜EP626｜勵志鷹laichieagle",
+      "publishedAt": "2026-12-30",
+      "youtube": "Q1wc8i_TU2E",
+      "duration": 3254,
+      "automatic": true
+    },
+    {
+      "id": "yt-yApVZg7jqKw",
+      "showId": "shen-talk",
+      "title": "#沈春華《發生沈麼事》S2EP12 — 49歲提早退休，存多少錢才夠？嫺人分享安心退休的理財心法 ft.嫺人",
+      "publishedAt": "2026-12-30",
+      "youtube": "yApVZg7jqKw",
+      "duration": 2836,
+      "automatic": true
+    },
+    {
+      "id": "yt-YI7ar8mmLHo",
+      "showId": "roadside",
+      "title": "塔羅師都係「渣男磁石」？前世埃及皇后被斬頭・同行分手大鬥法！",
+      "publishedAt": "2026-12-30",
+      "youtube": "YI7ar8mmLHo",
+      "duration": 1239,
+      "automatic": true
+    },
+    {
       "id": "yt-CzxpiiexYz4",
       "showId": "h3-podcast",
       "title": "I'm About to Make (another) Huge Mistake",
       "publishedAt": "2026-12-29",
       "youtube": "CzxpiiexYz4",
       "duration": 5986,
+      "automatic": true
+    },
+    {
+      "id": "yt-ElKNDmI34Ok",
+      "showId": "rest-is-politics-us",
+      "title": "The Moments That Turned America Against Trump",
+      "publishedAt": "2026-12-29",
+      "youtube": "ElKNDmI34Ok",
+      "duration": 2047,
+      "automatic": true
+    },
+    {
+      "id": "yt-G5C930or8lQ",
+      "showId": "twit",
+      "title": "Biggest Tech Moments of 2026 - Looking Back at the Year in Technology",
+      "publishedAt": "2026-12-29",
+      "youtube": "G5C930or8lQ",
+      "duration": 11790,
+      "automatic": true
+    },
+    {
+      "id": "yt-gkJM4dHATmQ",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2602 - Brian Cory Dobbs",
+      "publishedAt": "2026-12-29",
+      "youtube": "gkJM4dHATmQ",
+      "duration": 10194,
       "automatic": true
     },
     {
@@ -97,6 +160,24 @@
       "publishedAt": "2026-12-29",
       "youtube": "UR3QlgjtITA",
       "duration": 3560,
+      "automatic": true
+    },
+    {
+      "id": "yt-w9ym_Yfng9c",
+      "showId": "rest-is-politics",
+      "title": "A Palestinian and an Israeli Choose Forgiveness Over Revenge",
+      "publishedAt": "2026-12-29",
+      "youtube": "w9ym_Yfng9c",
+      "duration": 2410,
+      "automatic": true
+    },
+    {
+      "id": "yt-ZtMC3r9GDmU",
+      "showId": "h3-podcast",
+      "title": "Ethan Klein Responds to Trisha Paytas & Moses' LIES",
+      "publishedAt": "2026-12-29",
+      "youtube": "ZtMC3r9GDmU",
+      "duration": 4758,
       "automatic": true
     },
     {
@@ -3559,7 +3640,7 @@
     {
       "id": "yt-v1X9Fqs5a14",
       "showId": "lex-fridman",
-      "title": "GTA 6, Crime, Money, Prison & the Biggest Jewel Thief in US History | Lex Fridman Podcast #505",
+      "title": "GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "publishedAt": "2026-11-19",
       "youtube": "v1X9Fqs5a14",
       "duration": 12074,
