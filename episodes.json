@@ -73,6 +73,60 @@
   },
   "episodes": [
     {
+      "id": "yt-9pcDe70uvMY",
+      "showId": "hard-fork",
+      "title": "The Future of A.I.: What's Coming for Us in 2027? | Hard Fork",
+      "publishedAt": "2027-01-01",
+      "youtube": "9pcDe70uvMY",
+      "duration": 3278,
+      "automatic": true
+    },
+    {
+      "id": "yt-Bfv23BWqInA",
+      "showId": "dashu-mandarin",
+      "title": "From a Tiny Chinese Village to Russia… Her Incredible Journey! | Chinese Podcast #234",
+      "publishedAt": "2027-01-01",
+      "youtube": "Bfv23BWqInA",
+      "duration": 2434,
+      "automatic": true
+    },
+    {
+      "id": "yt-hFEczTYmfxQ",
+      "showId": "drink-with-mario",
+      "title": "S8EP193 大人學游泳別急著游，先花一半時間練基本功｜國風國中游泳隊教練｜張育銘",
+      "publishedAt": "2027-01-01",
+      "youtube": "hFEczTYmfxQ",
+      "duration": 4057,
+      "automatic": true
+    },
+    {
+      "id": "yt-Ptpx5VUtVPw",
+      "showId": "uson",
+      "title": "與Son對話 | Sony Chan | 曾在香港遭拒絕，卻在法國闖出一片天，活出不受限制的人生 | 張慧敏 | 職場慧眼 | 中文字幕",
+      "publishedAt": "2027-01-01",
+      "youtube": "Ptpx5VUtVPw",
+      "duration": 5824,
+      "automatic": true
+    },
+    {
+      "id": "yt-wARfgozZK80",
+      "showId": "rest-is-history",
+      "title": "Bringing Back The Lost Music of Medieval England",
+      "publishedAt": "2027-01-01",
+      "youtube": "wARfgozZK80",
+      "duration": 2571,
+      "automatic": true
+    },
+    {
+      "id": "yt--hWPySKS5Xk",
+      "showId": "joe-rogan",
+      "title": "Joe Rogan Experience #2603 - Brian Simpson",
+      "publishedAt": "2026-12-31",
+      "youtube": "-hWPySKS5Xk",
+      "duration": 11238,
+      "automatic": true
+    },
+    {
       "id": "yt--ZJLzXsfj9k",
       "showId": "mel",
       "title": "Eat THIS for Weight Loss, Better Sleep, & More Energy With Dr. Dan Gubler",
@@ -84,10 +138,19 @@
     {
       "id": "yt-AfrUPc-8zys",
       "showId": "onyourpsy",
-      "title": "不再把不舒服往肚子裡吞。《勇敢的逃跑計畫》玩笑好不好笑，由被開玩笑的人決定｜哇賽讀心書",
+      "title": "被開玩笑、揪團沒被算進去…你不必一個人勇敢《勇敢的逃跑計畫》｜哇賽讀心書",
       "publishedAt": "2026-12-31",
       "youtube": "AfrUPc-8zys",
       "duration": 1872,
+      "automatic": true
+    },
+    {
+      "id": "yt-dzy34_3KL0g",
+      "showId": "h3-podcast",
+      "title": "I am getting a restraining order against tamara joseph",
+      "publishedAt": "2026-12-31",
+      "youtube": "dzy34_3KL0g",
+      "duration": 6600,
       "automatic": true
     },
     {
@@ -97,6 +160,15 @@
       "publishedAt": "2026-12-31",
       "youtube": "E1jIkKXc434",
       "duration": 1235,
+      "automatic": true
+    },
+    {
+      "id": "yt-hpSijt4F07g",
+      "showId": "rest-is-history",
+      "title": "The Two Sides of Charles Dickens",
+      "publishedAt": "2026-12-31",
+      "youtube": "hpSijt4F07g",
+      "duration": 4585,
       "automatic": true
     },
     {
@@ -115,6 +187,15 @@
       "publishedAt": "2026-12-31",
       "youtube": "LGcT228mV1Y",
       "duration": 2122,
+      "automatic": true
+    },
+    {
+      "id": "yt-NljjYWP_4g0",
+      "showId": "lex-fridman",
+      "title": "AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
+      "publishedAt": "2026-12-31",
+      "youtube": "NljjYWP_4g0",
+      "duration": 9581,
       "automatic": true
     },
     {
@@ -456,7 +537,7 @@
       "title": "Why You’re Stuck In A Dopamine Hole (and how to escape) - Newel Of Knowledge (4K)",
       "publishedAt": "2026-12-26",
       "youtube": "D1spGsH2aXI",
-      "duration": 6506,
+      "duration": 6482,
       "automatic": true
     },
     {
@@ -870,7 +951,7 @@
       "title": "The Ancient Philosophy That Beats Stoicism - Jonny Thomson (4K)",
       "publishedAt": "2026-12-21",
       "youtube": "NOIPNsfaRyE",
-      "duration": 5916,
+      "duration": 5891,
       "automatic": true
     },
     {
@@ -1167,7 +1248,7 @@
       "title": "“I Spent 80 Years at War With Myself” - Sylvester Stallone",
       "publishedAt": "2026-12-17",
       "youtube": "3DJrWfBP6vM",
-      "duration": 4614,
+      "duration": 4590,
       "automatic": true
     },
     {
@@ -1425,7 +1506,7 @@
     {
       "id": "yt-12IVOM1pccw",
       "showId": "diary-of-a-ceo",
-      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+      "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
       "publishedAt": "2026-12-14",
       "youtube": "12IVOM1pccw",
       "duration": 8219,
@@ -1572,7 +1653,7 @@
       "title": "What Real Therapy Sessions With Incels Reveal - Dr Andrew Thomas & George TinMen",
       "publishedAt": "2026-12-14",
       "youtube": "ZOz62hcZ_qA",
-      "duration": 8061,
+      "duration": 8037,
       "automatic": true
     },
     {
@@ -1662,7 +1743,7 @@
       "title": "Why Ambitious Men Struggle To Find Love - Riley Green (live performance)",
       "publishedAt": "2026-12-12",
       "youtube": "mVD4DCDh-hU",
-      "duration": 4618,
+      "duration": 4594,
       "automatic": true
     },
     {
@@ -1770,7 +1851,7 @@
       "title": "You’re Running Out Of Time To Figure Out Your Life - Dr Meg Jay",
       "publishedAt": "2026-12-10",
       "youtube": "awBialpvOKk",
-      "duration": 4840,
+      "duration": 4816,
       "automatic": true
     },
     {
@@ -2094,7 +2175,7 @@
       "title": "The World Of Red Rising: A Very Deep Dive - Pierce Brown",
       "publishedAt": "2026-12-07",
       "youtube": "0ah9nj1RX10",
-      "duration": 11321,
+      "duration": 11297,
       "automatic": true
     },
     {
@@ -2301,7 +2382,7 @@
       "title": "The Deadly Crisis Affecting 75% Of Homes - Ariana Thacker",
       "publishedAt": "2026-12-05",
       "youtube": "nAYGcwS4qaY",
-      "duration": 6083,
+      "duration": 6059,
       "automatic": true
     },
     {
@@ -2427,7 +2508,7 @@
       "title": "Everything You Know About The Middle Ages Is Wrong - Dan Jones (4K)",
       "publishedAt": "2026-12-03",
       "youtube": "G7buIXLXqMU",
-      "duration": 5536,
+      "duration": 5512,
       "automatic": true
     },
     {
@@ -2688,7 +2769,7 @@
       "title": "Why Hitting Puberty Late Shapes Your Whole Life - Mike Rice",
       "publishedAt": "2026-11-30",
       "youtube": "gmu7PuEQkh0",
-      "duration": 6695,
+      "duration": 6671,
       "automatic": true
     },
     {
@@ -2868,7 +2949,7 @@
       "title": "Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7",
       "publishedAt": "2026-11-28",
       "youtube": "1rponSUD1L8",
-      "duration": 6733,
+      "duration": 6709,
       "automatic": true
     },
     {
@@ -3536,7 +3617,7 @@
       "title": "The Perfect Storm Reshaping The Global Economy - Steve Keen (4K)",
       "publishedAt": "2026-11-21",
       "youtube": "zoGoRBYKQrg",
-      "duration": 5375,
+      "duration": 5350,
       "automatic": true
     },
     {
